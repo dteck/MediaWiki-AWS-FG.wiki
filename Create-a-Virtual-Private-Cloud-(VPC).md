@@ -100,3 +100,19 @@ For the next steps we will focus on the Network Access Control Lists (ACLs) and 
 <p align="left">
 <img src="https://raw.githubusercontent.com/dteck/MediaWiki-AWS-FG/main/github_wiki_images/vpc_acl_01.png">
 <br>
+
+From the Network ACL details page you can see the list of rules for what is and is not allowed to access your VPC. By default all traffic is blocked. To update this to allow all traffic (shown here) we need to edit the Inbound and Outbound rules.
+</p>
+<br>
+<br>
+
+
+### Network ACL - Update Inbound and Outbound Rules
+<p align="left">
+<img src="https://raw.githubusercontent.com/dteck/MediaWiki-AWS-FG/main/github_wiki_images/vpc_acl_02.png">
+<br>
+
+To edit the rules use the Actions button in the top right corner of the screen. It will show a dropdown menu with options for editing the Inbound and Outbound rules.
+
+</p>
+<br>
