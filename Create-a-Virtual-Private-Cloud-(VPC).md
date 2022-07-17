@@ -109,7 +109,23 @@ From the Network ACL details page you can see the list of rules for what is and 
 
 ### Network ACL - Update Inbound and Outbound Rules
 <p align="left">
-<img src="https://raw.githubusercontent.com/dteck/MediaWiki-AWS-FG/main/github_wiki_images/vpc_acl_02.png">
+<img align="left" src="https://raw.githubusercontent.com/dteck/MediaWiki-AWS-FG/main/github_wiki_images/vpc_acl_02.png">
+<br>
+
+To edit the rules use the Actions button in the top right corner of the screen. It will show a dropdown menu with options for editing the Inbound and Outbound rules.
+</p>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+### Network ACL - New Inbound and Outbound Rules
+<p align="left">
+<img src="https://raw.githubusercontent.com/dteck/MediaWiki-AWS-FG/main/github_wiki_images/vpc_acl_03.png">
 <br>
 
 To edit the rules use the Actions button in the top right corner of the screen. It will show a dropdown menu with options for editing the Inbound and Outbound rules.
