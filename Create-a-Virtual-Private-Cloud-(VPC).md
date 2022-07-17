@@ -2,22 +2,16 @@
 Virtual Private Cloud (VPC) is a service that lets you launch AWS resources in a logically isolated virtual network that you define
 
 ## Navigate to VPC
-<img align="left" src="https://raw.githubusercontent.com/dteck/MediaWiki-AWS-FG/main/github_wiki_images/vpc_01.png">
+<p align="center">
+  <img align="left" src="https://raw.githubusercontent.com/dteck/MediaWiki-AWS-FG/main/github_wiki_images/vpc_01.png">
+</p>
 
 <br>
 To navigate to the Virtual Private Cloud networking options use the search bar at the top of the screen and enter "VPC".
 <br>
-<br>
+
 The first result will take you to the VPC overview page.
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
+
 
 ## Create a new VPC
 <img align="left" src="https://raw.githubusercontent.com/dteck/MediaWiki-AWS-FG/main/github_wiki_images/vpc_02.png">
