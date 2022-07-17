@@ -7,11 +7,12 @@ Virtual Private Cloud (VPC) is a service that lets you launch AWS resources in a
 <br>
 To navigate to the Virtual Private Cloud networking options use the search bar at the top of the screen and enter "VPC".
 <br>
-</p>
-
-
-
+<br>
 The first result will take you to the VPC overview page.
+</p>
+<br>
+
+
 
 
 ## Create a new VPC
