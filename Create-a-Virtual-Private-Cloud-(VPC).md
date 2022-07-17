@@ -60,7 +60,36 @@ The next question asks you to select how many [Availability Zones](https://docs.
 <br>
 
 You will then be asked how many subnets you would like to create in each of these availability zones. You can select this number for both a set of public subnets (allows public traffic) and private subnets (only allows internal traffic).
+<br>
+<br>
+
+You will also be able to create [Network Address Translation (NAT) gateways](https://docs.aws.amazon.com/vpc/latest/userguide/vpc-nat-gateway.html) for the private subnets. You can use a NAT gateways to allow instances in private subnets connect to services outside your VPC but external services wont be able to initiate connections with those instances
+<br>
+<br>
+
+You can also create [VPC Endpoints](https://docs.aws.amazon.com/vpc/latest/privatelink/concepts.html?ref=wellarchitected#:~:text=VPC%20endpoints-,A,-service%20consumer%20creates) which are resources that allow you to connect your VPC to other AWS services using private IP addresses. By default an S3 endpoint is created and I recommend leaving this option set unless you have a specific need to change it.
+<br>
+<br>
+The last options are for Domain Name systems (DNS). They are enabled by default and they allow AWS to assign names to the IP addresses of your resources and direct traffic using those names. I recommend leaving these enabled unless you have a specific need to disable them.
 </p>
 <br>
 <br>
 
+### Create a new VPC - Map of Resources
+<p align="left">
+<img src="https://raw.githubusercontent.com/dteck/MediaWiki-AWS-FG/main/github_wiki_images/vpc_05.png">
+<br>
+
+The right hand side of the screen will show you a map of the VPC and its resources you are creating as you select your options. This is just to help you visualize and understand the structure of your VPC. with all of your options set and this map showing your layout you can click the Create VPC buttn at the bottom of the page.
+</p>
+
+## VPC Overview
+<p align="left">
+<img src="https://raw.githubusercontent.com/dteck/MediaWiki-AWS-FG/main/github_wiki_images/vpc_06.png">
+<br>
+
+With the VPC created you can now go to the VPC overview page and see a list of the resources available to you.
+<br>
+<br>
+
+For the next steps we will focus on the Network Access Control Lists (ACLs) and the Security Groups.
