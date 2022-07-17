@@ -16,15 +16,12 @@ The first result will take you to the VPC overview page.
 
 
 ## Create a new VPC
+<p align="left">
 <img align="left" src="https://raw.githubusercontent.com/dteck/MediaWiki-AWS-FG/main/github_wiki_images/vpc_02.png">
 
 <br>
 At the top of the overview page use the "Create VPC" button to start creating a new Virtual Private Cloud.
-<br>
-<br>
-<br>
-<br>
-<br>
+</p>
 <br>
 
 ### Create a new VPC - Settings 1
