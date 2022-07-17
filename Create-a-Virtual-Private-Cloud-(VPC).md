@@ -23,6 +23,7 @@ At the top of the overview page use the "Create VPC" button to start creating a 
 <br>
 
 ### Create a new VPC - Settings 1
+<p align="left">
 <img align="left" src="https://raw.githubusercontent.com/dteck/MediaWiki-AWS-FG/main/github_wiki_images/vpc_03.png">
 
 <br>
@@ -45,12 +46,7 @@ You will also be asked if you want to include IPv6 blocks. For our purposes this
 <br>
 
 Next you will be asked if you want this VPC to run alongside other VPCs (default) or if you want it to be run on hardware dedicated to you alone (dedicated). I recommend using the default value unless you have a need for dedicated hardware.
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
+</p>
 <br>
 <br>
 
