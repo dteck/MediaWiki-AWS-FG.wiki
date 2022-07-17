@@ -122,6 +122,10 @@ To edit the rules use the Actions button in the top right corner of the screen. 
 <br>
 <br>
 <br>
+<br>
+<br>
+<br>
+<br>
 
 ### Network ACL - New Inbound and Outbound Rules
 <p align="left">
