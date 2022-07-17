@@ -94,3 +94,9 @@ With the VPC created you can now go to the VPC overview page and see a list of t
 
 For the next steps we will focus on the Network Access Control Lists (ACLs) and the Security Groups.
 </p>
+<br>
+
+## Network ACL
+<p align="left">
+<img src="https://raw.githubusercontent.com/dteck/MediaWiki-AWS-FG/main/github_wiki_images/vpc_acl_01.png">
+<br>
