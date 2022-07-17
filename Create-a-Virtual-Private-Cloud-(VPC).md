@@ -67,3 +67,12 @@ Next you will be asked if you want this VPC to run alongside other VPCs (default
 <img align="left" src="https://raw.githubusercontent.com/dteck/MediaWiki-AWS-FG/main/github_wiki_images/vpc_04.png">
 
 <br>
+
+The next question asks you to select how many [Availability Zones](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/using-regions-availability-zones.html?icmpid=docs_ec2_console#concepts-regions-availability-zones:~:text=Availability%20Zones-,Each,-Region%20has%20multiple) you would like included in this VPC. Availability zones are physically separated data centers in a region. Operating across multiple availability zones allows your services to recover from outages at any one datacenter.
+<br>
+<br>
+
+You will then be asked how many subnets you would like to create in each of these availability zones. You can select this number for both a set of public subnets (allows public traffic) and private subnets (only allows internal traffic).
+<br>
+<br>
+
