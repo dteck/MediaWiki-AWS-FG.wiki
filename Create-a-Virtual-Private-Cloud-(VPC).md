@@ -93,3 +93,4 @@ With the VPC created you can now go to the VPC overview page and see a list of t
 <br>
 
 For the next steps we will focus on the Network Access Control Lists (ACLs) and the Security Groups.
+</p>
