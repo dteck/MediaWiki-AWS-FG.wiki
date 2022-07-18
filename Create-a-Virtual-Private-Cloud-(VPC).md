@@ -125,7 +125,7 @@ To edit the rules use the Actions button in the top right corner of the screen. 
 <br>
 <br>
 
-### Network ACL - New Inbound and Outbound Rules
+### Network ACL - Adding and Removing Rules
 <p align="left">
 <img src="https://raw.githubusercontent.com/dteck/MediaWiki-AWS-FG/main/github_wiki_images/vpc_acl_03.png">
 <br>
@@ -135,11 +135,15 @@ You will then need to fill in the following options
 * Type: **All Traffic**
 * Source: **0.0.0.0/0**
 * allow/deny: **Allow**
-
 <br>
+
 This tells the Access control list that you want to allow all traffic types from anywhere on the internet to talk to your resources inside of the VPC. Don't let this scare you as you will still be able to filter out traffic using your security groups which will be much more restrictive.
-
-
-
 </p>
 <br>
+
+## Security Groups
+<p align="left">
+<img src="https://raw.githubusercontent.com/dteck/MediaWiki-AWS-FG/main/github_wiki_images/vpc_sg_01.png">
+<br>
+
+</p>
