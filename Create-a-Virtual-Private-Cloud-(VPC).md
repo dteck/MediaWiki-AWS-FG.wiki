@@ -146,4 +146,34 @@ This tells the Access control list that you want to allow all traffic types from
 <img src="https://raw.githubusercontent.com/dteck/MediaWiki-AWS-FG/main/github_wiki_images/vpc_sg_01.png">
 <br>
 
+For our security groups we will want to again edit our Inbound and Outbound rules but here we will only want to allow 
+* HTTP (port 80) from anywhere (0.0.0.0/0)
+* HTTPS (port 443) from anywhere (0.0.0.0/0)
+* MYSQL/Aurora (port 3306) originating from inside the security group ([security group name])
+
 </p>
+
+### Security Groups - Edit Rules
+<p align="left">
+<img align="left" src="https://raw.githubusercontent.com/dteck/MediaWiki-AWS-FG/main/github_wiki_images/vpc_sg_02.png">
+<br>
+
+Like the ACL pages the Inbound and Outbound rules can be edited by using the **Action **button in the top right corner.
+
+</p>
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+### Security Groups - Edit Rules
+<p align="left">
+<img src="https://raw.githubusercontent.com/dteck/MediaWiki-AWS-FG/main/github_wiki_images/vpc_sg_03.png">
+<br>
+
+Here again you can use the Add Rule button in the bottom left and you will need to fill in
+* **Type**: The type of traffic you want to allow (HTTP, HTTPS, MYSQL)
+* **Source**: Where the traffic is coming from (0.0.0.0/0 and the Security Group itself)
