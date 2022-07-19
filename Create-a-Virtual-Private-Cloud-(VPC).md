@@ -169,7 +169,7 @@ Like the ACL pages the Inbound and Outbound rules can be edited by using the **A
 <br>
 <br>
 
-### Security Groups - Edit Rules
+### Security Groups - Add Rules
 <p align="left">
 <img src="https://raw.githubusercontent.com/dteck/MediaWiki-AWS-FG/main/github_wiki_images/vpc_sg_03.png">
 <br>
@@ -177,3 +177,7 @@ Like the ACL pages the Inbound and Outbound rules can be edited by using the **A
 Here again you can use the Add Rule button in the bottom left and you will need to fill in
 * **Type**: The type of traffic you want to allow (HTTP, HTTPS, MYSQL)
 * **Source**: Where the traffic is coming from (0.0.0.0/0 and the Security Group itself)
+
+# Next Steps
+With these networking resources created and the ACL and Security Group permission set you can now move on to <br>
+[[Create Identity and Access Management (IAM) Users and Roles]]
