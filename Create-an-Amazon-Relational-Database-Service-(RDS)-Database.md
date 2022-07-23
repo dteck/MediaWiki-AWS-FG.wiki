@@ -250,6 +250,10 @@ You can enable or disable logging to monitor your database resource usage as wel
 <br>
 <br>
 <br>
+<br>
+<br>
+<br>
+<br>
 
 </p>
 <br>
@@ -304,7 +308,7 @@ Amazon will look at the options you have selected and give you an estimate of th
 
 ### Create a Database - Overview
 <p align="left">
-<img align="left" src="https://raw.githubusercontent.com/dteck/MediaWiki-AWS-FG/main/github_wiki_images/rds_20.png">
+<img src="https://raw.githubusercontent.com/dteck/MediaWiki-AWS-FG/main/github_wiki_images/rds_20.png">
 <br>
 
 After a few minutes your Database will be ready and it will appear in the list of DB Instances.
