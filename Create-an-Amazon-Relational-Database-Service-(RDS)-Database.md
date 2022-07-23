@@ -187,3 +187,150 @@ Here you can select how you want your services to authenticate with the database
 
 </p>
 <br>
+
+### Create a Database - Initial DB Name
+<p align="left">
+<img align="left" src="https://raw.githubusercontent.com/dteck/MediaWiki-AWS-FG/main/github_wiki_images/rds_13.png">
+<br>
+
+You are able to specify a new Database name and AWS will create a blank DB on this server during setup. If you leave it blank then AWS will not create a new database on the server. We do not need to fill this in as the MediaWiki setup utility will create our database and tables.
+<br>
+<br>
+
+There is also the option to set the database parameters using default lists. I again left this at the suggested values.
+<br>
+<br>
+<br>
+<br>
+
+</p>
+<br>
+
+### Create a Database - Backups
+<p align="left">
+<img align="left" src="https://raw.githubusercontent.com/dteck/MediaWiki-AWS-FG/main/github_wiki_images/rds_14.png">
+<br>
+
+By default your databases will be backed up. You are able to disable this if you would like but it is not recommended. You are able to set the number of dats worth of backups to keep. Set a backup window to schedule the process outside of your busy times. And you can tell the system to copy any tags to the backups to help you stay organized.
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+</p>
+<br>
+
+### Create a Database - Encryption 
+<p align="left">
+<img align="left" src="https://raw.githubusercontent.com/dteck/MediaWiki-AWS-FG/main/github_wiki_images/rds_15.png">
+<br>
+
+Your databases are encrypted by default and you can disable this if you have some need to store it plain. You can also provide your own encryption key or allow Amazon to manage it for you. Here I am lettings Amazon manage the encryption keys for me. 
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+</p>
+<br>
+
+### Create a Database - Logging
+<p align="left">
+<img align="left" src="https://raw.githubusercontent.com/dteck/MediaWiki-AWS-FG/main/github_wiki_images/rds_16.png">
+<br>
+
+You can enable or disable logging to monitor your database resource usage as well as logs for auditing, errors, general information, and reports on queries that take excess time. Since this is not critical infrastructure I am leaving the logs minimal. 
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+</p>
+<br>
+
+### Create a Database - Maintenance 
+<p align="left">
+<img align="left" src="https://raw.githubusercontent.com/dteck/MediaWiki-AWS-FG/main/github_wiki_images/rds_17.png">
+<br>
+
+Since the database is "Managed" by Amazon they will perform maintenance for you. You can allow them to roll up minor versions of your database engine as well as set a maintenance window to avoid down time during peak usage times. 
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+</p>
+<br>
+
+### Create a Database - Deletion Protection
+<p align="left">
+<img align="left" src="https://raw.githubusercontent.com/dteck/MediaWiki-AWS-FG/main/github_wiki_images/rds_18.png">
+<br>
+
+With this enabled you will not be able to accidentally delete your database without going into the web portal and disabling deletion protection. This is enabled by default for "production" templates. It is also helpful if you will be managing your infrastructure with code. 
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+</p>
+<br>
+
+### Create a Database - Cost Estimate
+<p align="left">
+<img align="left" src="https://raw.githubusercontent.com/dteck/MediaWiki-AWS-FG/main/github_wiki_images/rds_19.png">
+<br>
+
+Amazon will look at the options you have selected and give you an estimate of the cost top operate this database for a month. You can use this to help adjust settings if you have budget constraints.
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+</p>
+<br>
+
+### Create a Database - Overview
+<p align="left">
+<img align="left" src="https://raw.githubusercontent.com/dteck/MediaWiki-AWS-FG/main/github_wiki_images/rds_20.png">
+<br>
+
+After a few minutes your Database will be ready and it will appear in the list of DB Instances.
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+</p>
+<br>
+
+### Create a Database - Instance Details
+<p align="left">
+<img align="left" src="https://raw.githubusercontent.com/dteck/MediaWiki-AWS-FG/main/github_wiki_images/rds_21.png">
+<br>
+
+Going to the details page for your Database instance you will see a section called **Connectivity and Security**. 
+<br>
+In this section there is an Endpoint listed. You will want to keep this URL in mind as we will need it later when setting up the MediaWiki instance.
+<br>
+<br>
+<br>
+<br>
+<br>
+
+</p>
+<br>
