@@ -335,6 +335,20 @@ In this section there is an Endpoint listed. You will want to keep this URL in m
 <br>
 <br>
 <br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
 
 </p>
 <br>
+
+# Next Steps
+With the Database created we can move on to<br>
+[[Create an Elastic Container Registry (ECR) Repository]]
