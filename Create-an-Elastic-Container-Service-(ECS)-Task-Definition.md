@@ -94,8 +94,6 @@ finally you specify the number of virtual Processors the container will use as w
 <br>
 <br>
 <br>
-<br>
-<br>
 
 ### Task Definition - Container Size and Task Roles
 <p align="left">
@@ -117,6 +115,60 @@ The Network mode will not be available to select if you are using Fargate to run
 <br>
 <br>
 <br>
+
+### Task Definition - Storage
+<p align="left">
+<img align="left" src="https://raw.githubusercontent.com/dteck/MediaWiki-AWS-FG/main/github_wiki_images/ecs_taskdef_07.png">
+<br>
+
+Here you will be asked how much storage you want the container to have. By default each container gets 21Gb of ephemeral storage. That means that once the container resets anything saved to it disappears. That is not how we want our uploaded files to operate so we need to attach the Elastic File system we created earlier. You can use the Add volume button to open the options for attaching the EFS. 
+<br>
+<br>
+
+You will want to select **Bind Mount** as the volume type and then enter the name of the File system you created earlier. In my case I names it **Wiki-Images**. 
+<br>
+<br>
+
+With the mounting type and name of the EFS set we need to tell Amazon where to attach it inside of our container. This is called a Mounting point. We tell it the Container we want this volume attached to Here is it the one container we specified above called wiki. We tell it that we want to attach the one volume we just named called Wiki-Images (called Source volume). Next we need to give it a path inside of our container to attach to. This is specified in the custom image as "**/var/www/html/imagesLink**" so be sure to mount to that location (called Container Path) . Finally we need to tell Amazon that this is **NOT **read only. We want to be able to read and write to this volume. 
+</p>
+<br>
+<br>
+
+
+### Task Definition - Monitoring
+<p align="left">
+<img align="left" src="https://raw.githubusercontent.com/dteck/MediaWiki-AWS-FG/main/github_wiki_images/ecs_taskdef_08.png">
+<br>
+
+Here Amazon offers us a way to monitor our tasks with several different services and logging levels. There may be additional costs for enabling the logging but I do still recommend it as it will help in identifying any errors that may occur later.
+<br>
+<br>
+
+</p>
 <br>
 <br>
 <br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+### Task Definition - Tags
+<p align="left">
+<img align="left" src="https://raw.githubusercontent.com/dteck/MediaWiki-AWS-FG/main/github_wiki_images/ecs_taskdef_09.png">
+<br>
+As always you are able to add tags to this resource to help you identify it if you are setting up large numbers of resources.
+<br>
+<br>
+</p>
+
+# Next Steps
+With our Task Definition created we can move on to <br>
+[[Create an Elastic Container Service (ECS) Service]]
