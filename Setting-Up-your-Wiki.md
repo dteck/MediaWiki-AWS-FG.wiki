@@ -82,13 +82,13 @@ Here the installer will check to make sure the system it is running on is capabl
 On this page you will be asked to enter what type of database you are using. We created a MySql database so we will select that option. 
 <br>
 <br>
-Next you will need to enter the the Database host which is the IP Address of your database. This can be found on the overview page of your Cloud SQL page.
+Next you will need to enter the the Database host which is the **Endpoint** Address of your database. This can be found on the overview page of Relational Database Service (RDS) Database.
 <br>
 <br>
-You will need to set a name for the database that will be created in your Cloud SQL server. I have used the default value of "my_wiki".
+You will need to set a name for the database that will be created in your RDS database. I have used the default value of "my_wiki".
 <br>
 <br>
-You can also set a prefix for your tables if you want to be able to run more than one wiki on the same Cloud SQL server.
+You can also set a prefix for your tables if you want to be able to run more than one wiki on the same RDS server.
 <br>
 <br>
 Finally you will be asked to provide the Username and Password for your database.
@@ -109,7 +109,7 @@ The installer will ask you if you would like to use the same account to run your
 <br>
 <br>
 
-In our case once we secure our Cloud SQL server it will not be as important to separate these permissions. So I am opting to use the same account for installation as I am for running the day to day.
+I am opting to use the same account for installation as I am for running the service day to day.
 <br>
 <br>
 <br>
@@ -143,7 +143,7 @@ At this point you can tell the installer that you are finished and it will gener
 <img align="left" src="https://raw.githubusercontent.com/dteck/Mediawiki-GCP-CR/main/github_wiki_images/wiki_07.png">
 <br>
 
-Here we need to select fi we want the wiki to be public so that anyone who can access it can read and write to it. Or if we want to restrict access in some way like allowing people to read it but not to write to it, or even making it so they cannot read any pages without being logged in.
+Here we need to select if we want the wiki to be public so that anyone who can access it can read and write to it. Or if we want to restrict access in some way like allowing people to read it but not to write to it, or even making it so they cannot read any pages without being logged in.
 <br>
 <br>
 
@@ -162,7 +162,7 @@ Since wikis are designed for sharing knowledge you can attach a copyright to eac
 <br>
 <br>
 
-To learn more about the differnet copyrights you can go here:
+To learn more about the different copyrights you can go here:
 [creativecommons.org](https://creativecommons.org/get-cc-savvy/)
 <br>
 <br>
@@ -262,11 +262,10 @@ Here there are a few miscellaneous extensions that you can enable. I am enabling
 <img align="left" src="https://raw.githubusercontent.com/dteck/Mediawiki-GCP-CR/main/github_wiki_images/wiki_18.png">
 <br>
 
-Here you are able to set the option to allow users to upload files and images or not. We went thought he trouble if connecting our storage buckets to our cloud Run instance so that we could allow users to upload files and images. So we will enable this option and leave the folders at the default locations.
+Here you are able to set the option to allow users to upload files and images or not. We went thought he trouble of connecting our elastic File system (EFS) to our Cluster-Service-Tasks so that we could allow users to upload files and images. So we will enable this option and leave the folders at the default locations.
 <br>
 <br>
 
-We will set the logo location when we make our edits to the configuration file so for now you can leave it as is. 
 <br>
 <br>
 <br>
@@ -316,7 +315,7 @@ You will be shown a page where you can watch the installation progress and see c
 <img align="left" src="https://raw.githubusercontent.com/dteck/Mediawiki-GCP-CR/main/github_wiki_images/wiki_22.png">
 <br>
 
-The installer will have generated a configuration file (LocalSettings.php) for you based on the options you selected during the setup process. You will need to save this file to your computer so that we can make a few modifications and then add it to our configuration buckets.
+The installer will have generated a configuration file (LocalSettings.php) for you based on the options you selected during the setup process. You will need to save this file to your computer so that we can make a few modifications and then add it to our configuration S3 bucket.
 <br>
 <br>
 <br>
