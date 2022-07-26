@@ -141,9 +141,6 @@ The last option is to indicate that we want this service to have a public IP. Th
 <br>
 <br>
 <br>
-<br>
-<br>
-<br>
 
 ### Deploy Service - Tags
 <p align="left">
@@ -163,6 +160,65 @@ As with most resources the last option is to include tags if you need to help yo
 <img align="left" src="https://raw.githubusercontent.com/dteck/MediaWiki-AWS-FG/main/github_wiki_images/ecs_service_10-1.png">
 <br>
 
-From the cluster overview page 
+From the cluster overview page you will now be able to see your service listed under the services tab. Clicking on this will take you to the services Overview page.
 <br>
 <br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+### Deploy Service - Service Overview
+<p align="left">
+<img align="left" src="https://raw.githubusercontent.com/dteck/MediaWiki-AWS-FG/main/github_wiki_images/ecs_service_09.png">
+<br>
+
+On the service overview page you will be shown performance metrics for your service. We want to navigate to the **Configuration and Tasks** tab which will show us the tasks that are being run by our service.
+<br>
+<br>
+
+Clicking on the running task will take you to the task overview page.
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+### Deploy Service - Task Overview
+<p align="left">
+<img align="left" src="https://raw.githubusercontent.com/dteck/MediaWiki-AWS-FG/main/github_wiki_images/ecs_service_10.png">
+<br>
+
+On the task overview page you will be shown information about the status of your task, the configuration, and importantly the network information. What we want to look for is the **Public IP** which will be listed on the right hand side of the screen.
+<br>
+<br>
+
+This IP address is how people will be able to connect to our wiki pages. There is also a link that will open this public IP in a new tab. Clicking on that will take us into the next section where we can configure our wiki
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+# Next Steps
+[[Setting Up your Wiki]]
