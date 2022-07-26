@@ -109,16 +109,60 @@ Here we will set how many tasks we want to run as well as minimum and maximum pe
 <br>
 <br>
 
-### Deploy Service - Number of Tasks
+### Deploy Service - Load Balancing
 <p align="left">
 <img align="left" src="https://raw.githubusercontent.com/dteck/MediaWiki-AWS-FG/main/github_wiki_images/ecs_service_06.png">
 <br>
 
-Here we will set how many tasks we want to run as well as minimum and maximum percentages. These are used to guide things like shutting down and restarting your containers. With the default of 100 minimum you are saying you want one task to always be available and with the 200 maximum you are telling Amazon it is ok to start a second task instance and make sure it is running before shutting down the old task instance. 
+If you would like you can specify a load balancer to manage traffic coming to your service. since we did not create one and we do not expect heavy traffic for this project I am going to set this to **None**
+<br>
+<br>
 
+### Deploy Service - Networking
+<p align="left">
+<img align="left" src="https://raw.githubusercontent.com/dteck/MediaWiki-AWS-FG/main/github_wiki_images/ecs_service_07.png">
+<br>
+
+Keeping with the networking we are asked to specify what Virtual Private Cloud (VPC) we want this service to operate inside of. Here we are going to select the VPC we created earlier. We will also need to specify what subnets we want to allow this service to use. Here I selected both of the public subnets that we created. 
+<br>
+<br>
+
+We will also need to select a Security Group and again I am using the security group we created earlier. Otherwise traffic will not be able to reach our service without updating the rules.
+<br>
+<br>
+
+The last option is to indicate that we want this service to have a public IP. This is important as this is how users will be able to reach our webpage. so we want this to be enabled. 
 <br>
 <br>
 <br>
 <br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+### Deploy Service - Tags
+<p align="left">
+<img align="left" src="https://raw.githubusercontent.com/dteck/MediaWiki-AWS-FG/main/github_wiki_images/ecs_service_08.png">
+<br>
+
+As with most resources the last option is to include tags if you need to help you keep your resources organized.
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+### Deploy Service - Navigate to the Service
+<p align="left">
+<img align="left" src="https://raw.githubusercontent.com/dteck/MediaWiki-AWS-FG/main/github_wiki_images/ecs_service_10-1.png">
+<br>
+
+From the cluster overview page 
 <br>
 <br>
