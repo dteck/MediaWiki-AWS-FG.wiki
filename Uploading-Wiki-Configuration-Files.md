@@ -22,6 +22,56 @@ The first result will take you to the S3 overview page.
 <img align="left" src="https://raw.githubusercontent.com/dteck/MediaWiki-AWS-FG/main/github_wiki_images/s3_Upload_01.png">
 <br>
 <br>
+To navigate to our configuration bucket use the left hand menu to open the Bucket list and look for the configuration bucket we created earlier. clicking on that will take us to a list of files in the bucket. 
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+## Uploading Files
+<p align="left">
+<img align="left" src="https://raw.githubusercontent.com/dteck/MediaWiki-AWS-FG/main/github_wiki_images/s3_Upload_02.png">
+<br>
+<br>
+to upload our confutation file and our logo file we can use the upload button. 
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+## Add Files
+<p align="left">
+<img align="left" src="https://raw.githubusercontent.com/dteck/MediaWiki-AWS-FG/main/github_wiki_images/s3_Upload_03.png">
+<br>
+<br>
+The upload page will allow you to either drag and drop your files or use the Add Files button. I am using the add files button. You are able to add multiple files one at a time to this list and they will be uploaded together when you press the **Upload** button at the bottom of the screen
+<br>
+<br>
+<br>
+<br>
+<br>
+
+## End Result
+<p align="left">
+<img align="left" src="https://raw.githubusercontent.com/dteck/MediaWiki-AWS-FG/main/github_wiki_images/s3_Upload_04.png">
+<br>
+<br>
+When you have uploaded the configuration file as well as your logo (PNG with a size of 135x135 pixels) you should see a list of files similar to the one shown here. Now when our service starts the containers they will be able to read these files. 
+
+<br>
+<br>
+<br>
 <br>
 <br>
 <br>
@@ -34,5 +84,5 @@ The first result will take you to the S3 overview page.
 <br>
 
 # Next Steps
-With our Task Definition created we can move on to <br>
-[[Create an Elastic Container Service (ECS) Service]]
+With our configuration file uploaded we now need to restart our service so that it will read in the file and begin serving pages <br>
+[[Restarting the Elastic Container Service (ECS) Service]]
