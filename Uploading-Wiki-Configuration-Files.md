@@ -15,15 +15,23 @@ The first result will take you to the S3 overview page.
 <br>
 <br>
 <br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
 
+
+## Navigate to Configuration Bucket
+<p align="left">
+<img align="left" src="https://raw.githubusercontent.com/dteck/MediaWiki-AWS-FG/main/github_wiki_images/s3_Upload_01.png">
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
 
 # Next Steps
 With our Task Definition created we can move on to <br>
